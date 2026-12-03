@@ -1,9 +1,3 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
-
-# advent-of-code-2026
-
-Created in [T3 Code](https://t3.codes).
-
 ## Note on AI use
 
 I'm using Advent of Code this year to learn C++, and I'm not competing on any leaderboard. In the past I found attempting AoC without AI quite hard, especially with the 24-hour constraint under a busy schedule and all the friction outside of the actual logic and core code. My main goal is still implementing the DSA logic and C++, so I'm using AI here to increase my rate of actually attempting the questions.
