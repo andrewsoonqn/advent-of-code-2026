@@ -40,10 +40,10 @@ For example, each of these small maps contains one square:
 
 ```
 #.###
-.#.#.
+.##.#
 ##.##
 .#.#.
-.#.#.
+.##.#
 ```
 
 These maps each contain two squares:

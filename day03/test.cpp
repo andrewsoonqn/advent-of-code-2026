@@ -23,7 +23,7 @@ int main() {
     check<int64_t>("part1 one-3", day03::part1(
         ".....\n.....\n.##..\n.##..\n.....\n"), 1);
     check<int64_t>("part1 one-4", day03::part1(
-        "#.###\n.#.#.\n##.##\n.#.#.\n.#.#.\n"), 1);
+        "#.###\n.##.#\n##.##\n.#.#.\n.##.#\n"), 1);
 
     check<int64_t>("part1 two-1", day03::part1(
         "#..#\n.##.\n.##.\n#..#\n"), 2);
